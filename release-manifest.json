@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "repository": "Machimoe-hoshiyomi/Machisora-Engine-Release",
+  "release": "v1.0.2",
+  "platforms": {
+    "windows": {
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "notes": "• Cập nhật Assistant chạy trên máy để phân biệt câu hỏi, yêu cầu soạn tin nhắn và lệnh thao tác trước khi xử lý.\n• Assistant dùng các lượt chat gần đây để hiểu câu hỏi nối tiếp hoặc lời đính chính của người dùng.\n• Khi được nhờ viết hộ, Assistant nhận diện người gửi và người nhận để soạn đúng vai. Bản nháp hiện trong chat để người dùng xem và sao chép.",
+      "asset": {
+        "name": "Machisora-Engine-Setup.exe",
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.2/Machisora-Engine-Setup.exe",
+        "size": 50153666,
+        "sha256": "470889d17b62db3d9aa37fc4a4544b618a1338db7f978e00ef79ae2ff9feac20"
+      }
+    },
+    "android": {
+      "version": "1.0.0",
+      "tag": "v1.0.2",
+      "notes": "APK đi kèm là cùng bản Android đã phát hành với v1.0.1. Thay đổi trong v1.0.2 tập trung vào bản Windows.",
+      "asset": {
+        "name": "app-release.apk",
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.2/app-release.apk",
+        "size": 727913191,
+        "sha256": "64e2ea5828cf016ad404921cf60f6424bb1b93638d5e81a2dfb400f23d3ad3d4"
+      }
+    }
+  }
+}

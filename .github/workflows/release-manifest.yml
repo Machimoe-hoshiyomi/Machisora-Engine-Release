@@ -1,0 +1,60 @@
+name: Publish update manifest
+
+on:
+  release:
+    types: [published, released, edited]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/release_manifest.py
+      - .github/workflows/release-manifest.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stable-update-manifest
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'Machimoe-hoshiyomi/Machisora-Engine-Release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the publisher from main
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: refs/heads/main
+          persist-credentials: true
+
+      - name: Read the latest stable release and validate both packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Retry briefly if the release event arrives before all asset digests.
+          for attempt in 1 2 3; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/latest.json" &&
+              python3 .github/scripts/release_manifest.py "$RUNNER_TEMP/latest.json"; then
+              exit 0
+            fi
+            if [[ "$attempt" != 3 ]]; then sleep 15; fi
+          done
+          exit 1
+
+      - name: Publish only the validated manifest when it changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- release-manifest.json
+          if git diff --cached --quiet -- release-manifest.json; then
+            echo 'Manifest is up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Machisora update manifest' -- release-manifest.json
+          git push origin HEAD:refs/heads/main
