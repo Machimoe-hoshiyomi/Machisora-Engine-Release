@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "repository": "Machimoe-hoshiyomi/Machisora-Engine-Release",
-  "release": "v1.0.2",
+  "release": "v1.0.3",
   "platforms": {
     "windows": {
-      "version": "1.0.2",
-      "tag": "v1.0.2",
-      "notes": "• Cập nhật Assistant chạy trên máy để phân biệt câu hỏi, yêu cầu soạn tin nhắn và lệnh thao tác trước khi xử lý.\n• Assistant dùng các lượt chat gần đây để hiểu câu hỏi nối tiếp hoặc lời đính chính của người dùng.\n• Khi được nhờ viết hộ, Assistant nhận diện người gửi và người nhận để soạn đúng vai. Bản nháp hiện trong chat để người dùng xem và sao chép.",
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "notes": "• Mở mục Có gì mới để xem ghi chú phát hành và kiểm tra cập nhật. Bạn chọn thời điểm tải và cài đặt. Machisora kiểm tra mã SHA-256 của bộ cài trước khi mở.\n• Trong Docs, bạn có thể đọc thêm tệp DOCX và PDF có lớp văn bản, rồi hỏi tiếp về tài liệu vừa đọc.\n• Trong Coding, chọn tệp chính và tối đa hai tệp hỗ trợ để hỏi về mã nguồn. Với tệp trong thư mục làm việc, nhập câu hỏi rồi bấm Gửi. Để trống ô nhập nếu muốn chạy Explain, Analyze hoặc Suggest.",
       "asset": {
         "name": "Machisora-Engine-Setup.exe",
-        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.2/Machisora-Engine-Setup.exe",
-        "size": 50153666,
-        "sha256": "470889d17b62db3d9aa37fc4a4544b618a1338db7f978e00ef79ae2ff9feac20"
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.3/Machisora-Engine-Setup.exe",
+        "size": 51184227,
+        "sha256": "6f4e6c553b0212ec79f3e4b42eda482042b515564f2efc102ac797af394e8f61"
       }
     },
     "android": {
-      "version": "1.0.0",
-      "tag": "v1.0.2",
-      "notes": "APK đi kèm là cùng bản Android đã phát hành với v1.0.1. Thay đổi trong v1.0.2 tập trung vào bản Windows.",
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "notes": "• Giao diện gọn hơn trên màn hình nhỏ. Bạn vẫn có thể mở lịch sử trò chuyện từ thanh bên. Các công cụ tinh chỉnh OCR được gom vào Tùy chọn.\n• Quét ảnh hoặc PDF, kiểm tra văn bản rồi đính kèm vào cuộc trò chuyện để yêu cầu tóm tắt hoặc hỏi về nội dung. Ứng dụng nhận dạng và tra cứu văn bản ngay trên thiết bị.\n• Mở Có gì mới để kiểm tra cập nhật. Khi bạn chọn tải APK, Machisora kiểm tra tệp và chữ ký trước khi chuyển sang trình cài đặt của Android.",
       "asset": {
         "name": "app-release.apk",
-        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.2/app-release.apk",
-        "size": 727913191,
-        "sha256": "64e2ea5828cf016ad404921cf60f6424bb1b93638d5e81a2dfb400f23d3ad3d4"
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.3/app-release.apk",
+        "size": 728659954,
+        "sha256": "5206c7de8f8c32de34650621c3b80f397e052a7bc5036a48105f23767b8f2410"
       }
     }
   }
