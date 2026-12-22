@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "repository": "Machimoe-hoshiyomi/Machisora-Engine-Release",
-  "release": "v1.0.3",
+  "release": "v1.0.4",
   "platforms": {
     "windows": {
-      "version": "1.0.3",
-      "tag": "v1.0.3",
-      "notes": "• Mở mục Có gì mới để xem ghi chú phát hành và kiểm tra cập nhật. Bạn chọn thời điểm tải và cài đặt. Machisora kiểm tra mã SHA-256 của bộ cài trước khi mở.\n• Trong Docs, bạn có thể đọc thêm tệp DOCX và PDF có lớp văn bản, rồi hỏi tiếp về tài liệu vừa đọc.\n• Trong Coding, chọn tệp chính và tối đa hai tệp hỗ trợ để hỏi về mã nguồn. Với tệp trong thư mục làm việc, nhập câu hỏi rồi bấm Gửi. Để trống ô nhập nếu muốn chạy Explain, Analyze hoặc Suggest.",
+      "version": "1.0.4",
+      "tag": "v1.0.4",
+      "notes": "• Chọn trực tiếp tệp từ máy tính, xem nguồn bên cạnh cuộc trò chuyện và hỏi về ảnh PNG, JPG hoặc PDF quét. Khi có trích dẫn, bạn có thể dò lại dòng hoặc trang chứa câu trả lời.\n• Assistant giữ dữ kiện vừa đính chính trong từng chat và phân biệt yêu cầu đổi chủ đề với yêu cầu viết lại câu trước. Dùng `/memory clear` để xóa bộ nhớ tạm của chat hiện tại mà vẫn giữ lịch sử hiển thị.\n• Giao diện mới gom Assistant, Docs và Coding vào cửa sổ chính. Nhấn Enter để gửi hoặc Shift+Enter để xuống dòng.",
       "asset": {
         "name": "Machisora-Engine-Setup.exe",
-        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.3/Machisora-Engine-Setup.exe",
-        "size": 51184227,
-        "sha256": "6f4e6c553b0212ec79f3e4b42eda482042b515564f2efc102ac797af394e8f61"
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.4/Machisora-Engine-Setup.exe",
+        "size": 199339545,
+        "sha256": "58b9ff3e581eed240b0c51594faf69e243deda5ff83560827dd02d5a90481db3"
       }
     },
     "android": {
       "version": "1.0.3",
-      "tag": "v1.0.3",
-      "notes": "• Giao diện gọn hơn trên màn hình nhỏ. Bạn vẫn có thể mở lịch sử trò chuyện từ thanh bên. Các công cụ tinh chỉnh OCR được gom vào Tùy chọn.\n• Quét ảnh hoặc PDF, kiểm tra văn bản rồi đính kèm vào cuộc trò chuyện để yêu cầu tóm tắt hoặc hỏi về nội dung. Ứng dụng nhận dạng và tra cứu văn bản ngay trên thiết bị.\n• Mở Có gì mới để kiểm tra cập nhật. Khi bạn chọn tải APK, Machisora kiểm tra tệp và chữ ký trước khi chuyển sang trình cài đặt của Android.",
+      "tag": "v1.0.4",
+      "notes": "• APK giữ nguyên từ bản 1.0.3. Bạn vẫn có thể quét ảnh hoặc PDF, kiểm tra bản chữ và đính kèm vào chat với Local Light. Nếu đã cài Android 1.0.3, bạn không cần cài lại.",
       "asset": {
         "name": "app-release.apk",
-        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.3/app-release.apk",
+        "url": "https://github.com/Machimoe-hoshiyomi/Machisora-Engine-Release/releases/download/v1.0.4/app-release.apk",
         "size": 728659954,
         "sha256": "5206c7de8f8c32de34650621c3b80f397e052a7bc5036a48105f23767b8f2410"
       }
